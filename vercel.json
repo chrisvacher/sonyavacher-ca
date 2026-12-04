@@ -1,0 +1,8 @@
+{
+  "outputDirectory": "public",
+  "redirects": [
+    { "source": "/(sample-page|home|home-new|about-me|my-services|contact-me|journal|basic-data-entry|organizing-calendar|diary-management|travel-arrangements)/?", "destination": "/", "permanent": true },
+    { "source": "/(20\\d\\d)/:path*", "destination": "/", "permanent": true },
+    { "source": "/(feed|comments/feed|wp-admin|wp-login.php)/?", "destination": "/", "permanent": true }
+  ]
+}
