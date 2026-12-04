@@ -1,8 +1,86 @@
 {
   "outputDirectory": "public",
+  "trailingSlash": false,
   "redirects": [
-    { "source": "/(sample-page|home|home-new|about-me|my-services|contact-me|journal|basic-data-entry|organizing-calendar|diary-management|travel-arrangements)/?", "destination": "/", "permanent": true },
-    { "source": "/(20\\d\\d)/:path*", "destination": "/", "permanent": true },
-    { "source": "/(feed|comments/feed|wp-admin|wp-login.php)/?", "destination": "/", "permanent": true }
+    {
+      "source": "/sample-page",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-new",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about-me",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/my-services",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-me",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/journal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/basic-data-entry",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/organizing-calendar",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/diary-management",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/travel-arrangements",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/comments/feed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:path*",
+      "destination": "/",
+      "permanent": true
+    }
   ]
 }
